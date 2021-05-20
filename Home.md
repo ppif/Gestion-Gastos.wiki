@@ -2,7 +2,7 @@ Proyecto gestión gastos
 
 El objetivo es crear un programa que controle los gastos de los usuarios.
 
-la versión 0,5
+la versión 1
 
 El usuario entrará en el programa, y tendrá la opción de login o crear cuenta.
 Opción A: Login. Sout "Por favor, introduce tus datos" (a través de java.utils.Scanner + String System.out.println("") + scanner.nextLine) 
@@ -18,9 +18,9 @@ Se le solicitará la siguiente información para crear un nuevo usuario:
 * -La contraseña se generará automáticamente a través de métodos .Random .
 
 
-Una vez Logeados, se le dará paso a su menú de Gestión de Gastos. 
+Una vez Logados, se le dará paso a su menú de Gestión de Gastos. 
 
-Versión 0,6
+Versión 1.5
 
 En este apartado, las opciones serán las siguientes:
 
