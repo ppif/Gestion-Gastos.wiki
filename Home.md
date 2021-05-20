@@ -24,9 +24,9 @@ Versión 0,6
 
 En este apartado, las opciones serán las siguientes:
 
-* -Añadir nuevo gasto introduciendo: nombre del gasto, fecha y cantidad.
-* -Modificar gasto pudiendo modificar los campos: nombre del gasto, fecha y/o cantidad.
+* -Añadir nuevo gasto introduciendo: nombre del gasto y cantidad.
+* -Modificar gasto pudiendo modificar los campos: nombre del gasto y cantidad.
 * -Borrar gasto.
-* -Listar gastos imprimiendo nombre, fecha y cantidad.
+* -Listar gastos imprimiendo nombre y cantidad.
 * -Salir (investigar cómo salir).
 
