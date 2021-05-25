@@ -30,3 +30,6 @@ En este apartado, las opciones serán las siguientes:
 * -Listar gastos imprimiendo nombre y cantidad.
 * -Salir (investigar cómo salir).
 
+
+MODIFICAR PERO LO PONGO PARA ACORDARNOS: Dimitri ha creado el apartado ControlerUsuario (editar usario, contraseña, borrar cuenta...)
+
